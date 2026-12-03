@@ -22,8 +22,7 @@
 <meta name="twitter:image" content="https://usaqiq.aze-ai.az/img/og-image.png">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebApplication","name":"UşaqIQ","url":"https://usaqiq.aze-ai.az/","inLanguage":"az","applicationCategory":"EducationalApplication","operatingSystem":"Web","description":"Uşağınızın nitq, motorika, idrak, sosial-emosional və özünəxidmət bacarıqlarını yaş qrupuna görə qiymətləndirən pulsuz test və ev şəraiti üçün fərdi inkişaf planı.","offers":{"@type":"Offer","price":"0","priceCurrency":"AZN"},"publisher":{"@id":"https://usaqiq.aze-ai.az/#center"}},
-{"@type":"MedicalOrganization","@id":"https://usaqiq.aze-ai.az/#center","name":"AN Psixoloji Dəstək və Reabilitasiya Mərkəzi","telephone":"+994554157215","address":{"@type":"PostalAddress","streetAddress":"Rizvan Teymurov 59, Nizami rayonu","addressLocality":"Bakı","addressCountry":"AZ"}}
+{"@type":"WebApplication","name":"UşaqIQ","url":"https://usaqiq.aze-ai.az/","inLanguage":"az","applicationCategory":"EducationalApplication","operatingSystem":"Web","description":"Uşağınızın nitq, motorika, idrak, sosial-emosional və özünəxidmət bacarıqlarını yaş qrupuna görə qiymətləndirən pulsuz test və ev şəraiti üçün fərdi inkişaf planı.","offers":{"@type":"Offer","price":"0","priceCurrency":"AZN"},"publisher":{"@id":"https://usaqiq.aze-ai.az/#center"}}
 ]}
 </script>
 <meta name="theme-color" content="#2563eb">
@@ -376,7 +375,6 @@ button{font-family:inherit; cursor:pointer; border:none;}
 <h1>UşaqIQ — uşaq inkişafı testi</h1>
 <p>Uşağınızın nitq, motorika, idrak, sosial-emosional və özünəxidmət bacarıqlarını yaş qrupuna görə qiymətləndirən pulsuz test. Nəticəyə əsasən ev şəraiti üçün fərdi inkişaf planı hazırlanır.</p>
 <p>Test diaqnoz qoymur və mütəxəssis qiymətləndirməsini əvəz etmir. Tətbiqi işə salmaq üçün JavaScript lazımdır.</p>
-<p>AN Psixoloji Dəstək və Reabilitasiya Mərkəzi, Bakı, Nizami rayonu, Rizvan Teymurov 59. Telefon: +994 55 415 72 15.</p>
 </main></noscript>
 
 <script src="plans-1-2.js"></script>
@@ -746,7 +744,7 @@ function screenCreating(){
   const d=document.createElement('div');
   d.innerHTML = `<h1 class="headline">Sizin fərdi tədris proqramınız yaradılır</h1>
   <div class="progress-fake"><div class="spinner"></div><div style="font-weight:700; color:var(--ink-soft);">Cavablarınız təhlil olunur...</div></div>
-  <div class="counter-box"><span class="num">AN Mərkəzi</span> təcrübəsinə əsaslanan inkişaf testi</div>`;
+  <div class="counter-box"><span class="num">Mütəxəssis</span> təcrübəsinə əsaslanan inkişaf testi</div>`;
   setTimeout(()=>{ if(!popupShown){ popupShown=true; showPopup(); } else { next(); } }, 900);
   return d;
 }
@@ -957,7 +955,7 @@ function screenThemes(){
 
 function screenCertified(){
   const d=document.createElement('div');
-  d.innerHTML = `<h1 class="headline">AN Mərkəzinin təcrübəsinə əsaslanır</h1>
+  d.innerHTML = `<h1 class="headline">Mütəxəssis təcrübəsinə əsaslanır</h1>
   <ul class="bullet-list">
     <li>Uşaq inkişafı ilə işləyən mərkəzin təcrübəsindən çıxış edir</li>
     <li>5 inkişaf sahəsi üzrə sadə və aydın sorğu</li>
@@ -965,7 +963,7 @@ function screenCertified(){
   </ul>
   <div style="background:linear-gradient(135deg,#e8f1fd,#f0e8fd); border-radius:20px; padding:26px; text-align:center; margin:16px 0 8px;">
     <div style="font-size:2.4rem; margin-bottom:10px;">👨‍👧📖</div>
-    <div style="display:inline-block; background:var(--coral); color:#fff; font-weight:800; font-size:.78rem; padding:6px 16px; border-radius:999px;">🎓 AN Psixoloji Dəstək və Reabilitasiya Mərkəzi</div>
+    <div style="display:inline-block; background:var(--coral); color:#fff; font-weight:800; font-size:.78rem; padding:6px 16px; border-radius:999px;">🎓 SECURITY GROUP</div>
   </div>
   <button class="big-btn" onclick="next()">Davam et</button>`;
   return d;
@@ -1057,7 +1055,7 @@ function screenGet3(){
 function screenReviews(){
   const d=document.createElement('div');
   d.innerHTML = `<h1 class="headline">Valideynlər üçün sadə və aydın</h1>
-  <p class="sub">UşaqIQ AN Psixoloji Dəstək və Reabilitasiya Mərkəzinin təcrübəsinə əsaslanır.</p>
+  <p class="sub">UşaqIQ uşaq inkişafı mütəxəssislərinin təcrübəsinə əsaslanır.</p>
   <ul class="bullet-list">
     <li>Test 5 inkişaf sahəsini əhatə edir</li>
     <li>Nəticəyə uyğun fərdi plan hazırlanır</li>
@@ -1078,7 +1076,7 @@ function screenExpert(){
   <div class="expert-card">
     <div class="quote">"</div>
     <p>Hər şey oyunla başlayır. Tətbiqimiz gündəlik sadə tapşırıqlar təklif edir ki, bu da oyunu ${state.age||'2-3'} yaşlı uşaqlar üçün real öyrənməyə çevirir.</p>
-    <div class="expert-who"><div class="av">🧑‍⚕️</div><div><b>AN Psixoloji Mərkəzi</b><br><span>Uşaq inkişafı və reabilitasiya</span></div></div>
+    <div class="expert-who"><div class="av">🧑‍⚕️</div><div><b>Mütəxəssis rəyi</b><br><span>Uşaq inkişafı və reabilitasiya</span></div></div>
   </div>
   <button class="big-btn" onclick="next()">Davam et</button>`;
   return d;
@@ -1298,7 +1296,7 @@ function buildPlanDoc(o){
 
   <h2>🏥 Mütəxəssisə Müraciət</h2>
   <p style="font-size:.85rem; color:#666;">Bu hesabat diaqnoz qoymur və mütəxəssis qiymətləndirməsini əvəz etmir.</p>
-  <p>${fr.consult} <b>AN Psixoloji Dəstək və Reabilitasiya Mərkəzi</b> ilə əlaqə saxlayın: <b>${o.contact||'+994 55 415 72 15'}</b></p>
+  <p>${fr.consult} <b>mütəxəssis</b> ilə əlaqə saxlayın: <b>${o.contact||'+994 55 415 72 15'}</b></p>
 
   <footer>Bu sənəd UşaqIQ tətbiqi tərəfindən avtomatik yaradılıb.<br><a href="https://aze-ai.az" style="color:#D2A55D; text-decoration:none; font-weight:700;">By securtiy_group</a><br>© 2026 Bütün hüquqlar qorunur.</footer>
   </body></html>`;
@@ -1359,7 +1357,7 @@ function screenReport(){
         ${weakDomains.length ? `Yuxarıdakı ev tapşırıqlarını 3-4 həftə mütəmadi tətbiq edin. <b>${weakDomains.join(', ')}</b> sahələrində irəliləyiş görünməzsə və ya geriləmə davam edərsə,` : 'Uşağınız ümumilikdə yaxşı inkişaf göstərir. Yenə də hər hansı sahədə geriləmə müşahidə etsəniz,'}
         vaxt itirmədən mütəxəssisə müraciət etmək vacibdir.
         <br><br>
-        <b>AN Psixoloji Dəstək və Reabilitasiya Mərkəzi</b>-nin sertifikatlı komandası (loqoped, ergoterapevt, psixoloq, ABA terapevt) bu hesabat əsasında uşağınız üçün <b>geniş, fərdi qiymətləndirmə aparıb konkret həll yolu</b> təklif edə bilər — məqsəd gecikmənin qarşısını erkən almaqdır.
+        Sertifikatlı mütəxəssislər (loqoped, ergoterapevt, psixoloq, ABA terapevt) bu hesabat əsasında uşağınız üçün <b>geniş, fərdi qiymətləndirmə aparıb konkret həll yolu</b> təklif edə bilər — məqsəd gecikmənin qarşısını erkən almaqdır.
       </p>
       <button class="big-btn" style="background:#fff; color:var(--bordo,#6A0000);" onclick="window.location.href='tel:+994554157215'">📞 Mərkəzlə Əlaqə Saxla</button>
       <p style="text-align:center; color:rgba(255,255,255,.85); font-weight:800; font-size:.85rem; margin-top:10px;">+994 55 415 72 15</p>
